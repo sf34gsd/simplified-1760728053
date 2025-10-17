@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: simplified-1760728053
+  annotations:
+    github.com/project-slug: sf34gsd/simplified-1760728053
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
